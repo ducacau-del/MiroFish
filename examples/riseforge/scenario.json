@@ -1,0 +1,60 @@
+{
+  "name": "RiseForge — piloto academia",
+  "language": "pt-BR",
+  "rounds": 10,
+  "execution": "manual_only",
+  "assumptions": {
+    "price_brl": 180,
+    "product_cost_brl": 75,
+    "gym_commission_rate": 0.1,
+    "subscribers": 300
+  },
+  "agents": [
+    {
+      "role": "proprietario_academia",
+      "goal": "avaliar parceria e risco operacional"
+    },
+    {
+      "role": "aluno_iniciante",
+      "goal": "avaliar simplicidade e confiança"
+    },
+    {
+      "role": "praticante_avancado",
+      "goal": "comparar qualidade e preço"
+    },
+    {
+      "role": "consumidor_sensivel_preco",
+      "goal": "avaliar acessibilidade"
+    },
+    {
+      "role": "distribuidor",
+      "goal": "avaliar margem e logística"
+    },
+    {
+      "role": "concorrente",
+      "goal": "avaliar reação comercial"
+    },
+    {
+      "role": "analista",
+      "goal": "identificar riscos e custos omitidos"
+    }
+  ],
+  "experiments": [
+    "precificacao_individual_vs_kit",
+    "comissao_5_10_15",
+    "entrega_academia_vs_direta",
+    "mensal_vs_anual"
+  ],
+  "rules": [
+    "Não tratar opiniões sintéticas como demanda real.",
+    "Não inventar dados de mercado.",
+    "Separar fatos de hipóteses.",
+    "Não executar sem autorização."
+  ],
+  "costs": {
+    "taxes_brl": null,
+    "packaging_brl": null,
+    "logistics_brl": null,
+    "payment_fees_brl": null
+  }
+}
