@@ -7,6 +7,7 @@ import ReportView from '../views/ReportView.vue'
 import InteractionView from '../views/InteractionView.vue'
 
 const routes = [
+  { path: '/riseforge', name: 'RiseForgeLab', component: () => import('../views/RiseForgeLab.vue') },
   {
     path: '/',
     name: 'Home',
